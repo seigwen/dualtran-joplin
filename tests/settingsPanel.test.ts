@@ -208,6 +208,15 @@ describe("renderPanelHtml", () => {
     expect(html).toMatch(/aria-label="[^"]+"/);
   });
 
+  it("lets the engine/target row wrap so long language names are readable", () => {
+    // The panel is ~250 px wide; two fixed columns leave ~110 px per select and
+    // clip "Chinese (Simplified)". A 140 px basis wraps the controls onto their
+    // own full-width lines in a narrow panel and keeps them side by side only
+    // when the host gives the panel room.
+    expect(html).toContain("flex-wrap: wrap");
+    expect(html).toContain(".row > div { flex: 1 1 140px; min-width: 0; }");
+  });
+
   it("marks the selected option and the current endpoint", () => {
     expect(html).toMatch(/<option value="openai" selected>OpenAI<\/option>/);
     expect(html).toContain('value="https://api.openai.com/v1"');
