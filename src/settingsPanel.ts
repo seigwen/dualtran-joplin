@@ -385,8 +385,12 @@ export function renderPanelHtml(model: PanelModel, status = ""): string {
   select, input { width: 100%; box-sizing: border-box; padding: 4px; }
   select:disabled, input:disabled { color: #888; background: #f5f5f5; }
   .hint { color: #666; font-size: 11px; margin: 2px 0 0; }
-  .row { display: flex; gap: 12px; }
-  .row > div { flex: 1; }
+  /* The side panel is ~250 px wide. Two fixed columns leave ~110 px per select,
+     which clips long language names ("Chinese (Simplified)"). Let the row wrap:
+     each control falls to its own full-width line in a narrow panel and the two
+     sit side by side only when the host gives the panel more room. */
+  .row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .row > div { flex: 1 1 140px; min-width: 0; }
   .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .panel-head h2 { margin: 0; }
   .panel-close { border: 1px solid #aaa; border-radius: 4px; background: #fff; color: #333; font-size: 12px; line-height: 1.4; padding: 2px 8px; cursor: pointer; white-space: nowrap; }
