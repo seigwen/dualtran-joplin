@@ -380,19 +380,21 @@ export function renderPanelHtml(model: PanelModel, status = ""): string {
 <head>
 <meta charset="utf-8">
 <style>
-  body { font-family: sans-serif; font-size: 13px; margin: 12px; }
+  html { color-scheme: light dark; }
+  body { font-family: sans-serif; font-size: 13px; margin: 12px;
+         background: var(--joplin-background-color, #fff); color: var(--joplin-color, #1f2328); }
   label { display: block; margin: 10px 0 2px; font-weight: 600; }
-  select, input { width: 100%; box-sizing: border-box; padding: 4px; }
-  select:disabled, input:disabled { color: #888; background: #f5f5f5; }
-  .hint { color: #666; font-size: 11px; margin: 2px 0 0; }
+  select, input { width: 100%; box-sizing: border-box; padding: 4px; color: var(--joplin-color, #1f2328); background: var(--joplin-background-color3, #fff); border: 1px solid var(--joplin-divider-color, #ccc); }
+  select:disabled, input:disabled { color: var(--joplin-color-faded, #888); background: var(--joplin-background-color3, #f5f5f5); }
+  .hint { color: var(--joplin-color-faded, #666); font-size: 11px; margin: 2px 0 0; }
   .row { display: flex; gap: 12px; }
   .row > div { flex: 1; }
   .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .panel-head h2 { margin: 0; }
-  .panel-close { border: 1px solid #aaa; border-radius: 4px; background: #fff; color: #333; font-size: 12px; line-height: 1.4; padding: 2px 8px; cursor: pointer; white-space: nowrap; }
-  .panel-close:hover { background: #eee; }
+  .panel-close { border: 1px solid var(--joplin-divider-color, #aaa); border-radius: 4px; background: var(--joplin-background-color3, #fff); color: var(--joplin-color, #333); font-size: 12px; line-height: 1.4; padding: 2px 8px; cursor: pointer; white-space: nowrap; }
+  .panel-close:hover { background: var(--joplin-background-color-hover3, #eee); }
   .actions { margin-top: 16px; display: flex; gap: 8px; }
-  #status { color: #666; margin-top: 8px; }
+  #status { color: var(--joplin-color-faded, #666); margin-top: 8px; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -471,10 +473,11 @@ export function renderProgressHtml(t: Translator, detail: string): string {
 <meta charset="utf-8">
 <style>
   html, body { height: 100%; }
-  body { margin: 0; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; font-family: sans-serif; font-size: 13px; color: #666; }
+  html { color-scheme: light dark; }
+  body { margin: 0; box-sizing: border-box; padding: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; font-family: sans-serif; font-size: 13px; color: var(--joplin-color-faded, #666); background: var(--joplin-background-color, #fff); }
   .spinner { width: 28px; height: 28px; border: 3px solid rgba(128, 128, 128, 0.25); border-top-color: #4a90d9; border-radius: 50%; animation: dualtran-spin 0.9s linear infinite; }
   p { margin: 0; }
-  .detail { font-size: 11px; color: #888; }
+  .detail { font-size: 11px; color: var(--joplin-color-faded, #888); }
   @keyframes dualtran-spin { to { transform: rotate(360deg); } }
 </style>
 </head>

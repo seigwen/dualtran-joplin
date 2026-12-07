@@ -257,4 +257,13 @@ describe("renderProgressHtml", () => {
     expect(html).not.toContain("<b>owned</b>");
     expect(html).toContain("&lt;b&gt;owned&lt;/b&gt;");
   });
+
+  it("uses Joplin theme variables so a dark host theme is followed", () => {
+    const panel = renderPanelHtml(model());
+    expect(panel).toContain("var(--joplin-background-color");
+    expect(panel).toContain("var(--joplin-color");
+    const progress = renderProgressHtml(t, "detail");
+    expect(progress).toContain("var(--joplin-background-color");
+    expect(progress).toContain("color-scheme: light dark");
+  });
 });
