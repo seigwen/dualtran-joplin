@@ -57,5 +57,7 @@
   "statusRefreshing": "Katalog yenileniyor…",
   "statusSaved": "Kaydedildi.",
   "closeButton": "Ayarları kapat",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Bir sorun bildir",
+  "feedbackIntro": "Bir hata mı buldunuz? Sürümünüz ve sisteminiz önceden doldurulmuş olarak GitHub'da bir sorun bildirin — veya bunun yerine bize e-posta gönderin"
 }

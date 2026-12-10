@@ -57,5 +57,7 @@
   "statusRefreshing": "Se reîmprospătează catalogul…",
   "statusSaved": "Salvat.",
   "closeButton": "Închide setările",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Raportează o problemă",
+  "feedbackIntro": "Ai găsit o eroare? Deschide un tichet pe GitHub cu versiunea și sistemul deja completate — sau trimite-ne un e-mail"
 }

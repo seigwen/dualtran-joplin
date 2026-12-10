@@ -57,5 +57,7 @@
   "statusRefreshing": "Actualisation du catalogue…",
   "statusSaved": "Enregistré.",
   "closeButton": "Fermer les paramètres",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Signaler un problème",
+  "feedbackIntro": "Un bug trouvé ? Ouvrez un ticket GitHub avec votre version et votre système déjà renseignés — ou écrivez-nous plutôt par e-mail."
 }

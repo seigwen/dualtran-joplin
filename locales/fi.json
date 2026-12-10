@@ -57,5 +57,7 @@
   "statusRefreshing": "Päivitetään luetteloa…",
   "statusSaved": "Tallennettu.",
   "closeButton": "Sulje asetukset",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Ilmoita ongelmasta",
+  "feedbackIntro": "Löysitkö virheen? Avaa GitHub-issue, johon versionsi ja järjestelmäsi on jo täytetty — tai lähetä meille sähköpostia."
 }

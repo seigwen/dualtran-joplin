@@ -57,5 +57,7 @@
   "statusRefreshing": "Katalog wird aktualisiert…",
   "statusSaved": "Gespeichert.",
   "closeButton": "Einstellungen schließen",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Ein Problem melden",
+  "feedbackIntro": "Einen Fehler gefunden? Öffne ein GitHub-Issue mit bereits eingetragener Version und System — oder schreib uns stattdessen eine E-Mail"
 }

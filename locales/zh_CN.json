@@ -57,5 +57,7 @@
   "settingsReasoningLabel": "推理强度（高级覆盖）",
   "settingsReasoningDescription": "设置面板的高级覆盖项：lowest、none、minimal、low、medium、high。",
   "closeButton": "关闭设置",
-  "progressTranslating": "正在翻译…"
+  "progressTranslating": "正在翻译…",
+  "btnFeedback": "反馈问题",
+  "feedbackIntro": "发现问题？打开已自动填入版本与系统信息的 GitHub issue，或直接发邮件给我们。"
 }

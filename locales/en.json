@@ -57,5 +57,7 @@
   "settingsReasoningLabel": "Reasoning effort (advanced override)",
   "settingsReasoningDescription": "Advanced override for the settings panel: lowest, none, minimal, low, medium, high.",
   "closeButton": "Close settings",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Report a problem",
+  "feedbackIntro": "Found a bug? Open a GitHub issue with your version and system already filled in — or email us instead."
 }

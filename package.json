@@ -1,7 +1,7 @@
 {
   "name": "joplin-plugin-dualtran",
   "version": "0.1.6",
-  "description": "DualTran for Joplin — open-source (MPL-2.0): translate a note into a separate note, keeping the source.",
+  "description": "DualTran for Joplin \u2014 open-source (MPL-2.0): translate a note into a separate note, keeping the source.",
   "license": "MPL-2.0",
   "author": "seigwen",
   "repository": {
@@ -21,7 +21,8 @@
     "i18n": "node scripts/i18n-translate.mjs",
     "pack:publish": "node scripts/pack-publish.js",
     "release": "npm run build && npm run pack:publish",
-    "verify": "npm run build && npm run typecheck && npm test && npm run conformance"
+    "verify": "npm run build && npm run typecheck && npm test && npm run feedback && npm run conformance",
+    "feedback": "vitest run tests/feedback.test.ts"
   },
   "keywords": [
     "joplin-plugin",

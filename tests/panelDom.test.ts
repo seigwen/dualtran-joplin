@@ -20,6 +20,7 @@ import { describe, expect, it } from "vitest";
 import { LOWEST, projectCatalog } from "../src/catalog";
 import { createTranslator } from "../src/i18n";
 import { buildPanelModel, renderPanelHtml } from "../src/settingsPanel";
+import { buildIssueUrl, buildMailtoUrl } from "../src/feedback";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const panelScriptPath = resolve(root, "dist/dualtran-panel.js");
@@ -29,8 +30,7 @@ const en = JSON.parse(readFileSync(resolve(root, "locales/en.json"), "utf8")) as
 const t = createTranslator(en);
 const catalog = projectCatalog(sample);
 
-const panelHtml = renderPanelHtml(
-  buildPanelModel(
+const panelModel = buildPanelModel(
     {
       engine: "ai",
       target: "zh-CN",
@@ -43,8 +43,15 @@ const panelHtml = renderPanelHtml(
     catalog,
     t,
     languageNames,
-  ),
-);
+  );
+
+panelModel.feedback = {
+  issueUrl: buildIssueUrl({ version: "0.1.7", platform: "Linux" }),
+  mailtoUrl: buildMailtoUrl({ version: "0.1.7", platform: "Linux" }),
+  intro: t("feedbackIntro"),
+  issueLabel: t("btnFeedback"),
+};
+const panelHtml = renderPanelHtml(panelModel);
 
 const skip = !existsSync(panelScriptPath);
 
@@ -134,5 +141,15 @@ describe.skipIf(skip)("panel script in a real DOM", () => {
 
   it("never puts a script tag in the HTML: setHtml assigns innerHTML, which does not execute it", () => {
     expect(panelHtml).not.toMatch(/<script/i);
+  });
+
+  it("posts the pre-filled feedback destinations on click", () => {
+    const { posts, click } = makePanel({ scriptFirst: false });
+    click("feedbackIssue");
+    click("feedbackEmail");
+    expect(posts).toEqual([
+      { action: "openFeedback", url: expect.stringContaining("github.com/seigwen/dualtran-joplin/issues/new") },
+      { action: "openFeedback", url: expect.stringContaining("mailto:seigwen@gmail.com") },
+    ]);
   });
 });

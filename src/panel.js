@@ -112,6 +112,16 @@
       post({ action: "close" });
     });
 
+    // Feedback buttons (FEEDBACK SPEC 1.0.0): the webview cannot open a browser
+    // itself, so it posts the URL and the plugin calls Joplin's openItem.
+    ["feedbackIssue", "feedbackEmail"].forEach(function (id) {
+      var button = el(id);
+      if (!button) return;
+      button.addEventListener("click", function () {
+        post({ action: "openFeedback", url: button.getAttribute("data-url") });
+      });
+    });
+
     return true;
   }
 

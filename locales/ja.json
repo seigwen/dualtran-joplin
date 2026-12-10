@@ -57,5 +57,7 @@
   "statusRefreshing": "カタログを更新中…",
   "statusSaved": "保存しました。",
   "closeButton": "設定を閉じる",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "問題の報告",
+  "feedbackIntro": "バグを見つけましたか？バージョンとシステムを入力済みの状態でGitHub issueを作成するか、メールでお知らせください"
 }

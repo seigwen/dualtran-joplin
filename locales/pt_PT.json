@@ -57,5 +57,7 @@
   "statusRefreshing": "A atualizar o catálogo…",
   "statusSaved": "Guardado.",
   "closeButton": "Fechar definições",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Reportar um problema",
+  "feedbackIntro": "Encontrou um erro? Abra um problema no GitHub com a sua versão e sistema já preenchidos — ou envie-nos um email"
 }

@@ -57,5 +57,7 @@
   "statusRefreshing": "جارٍ تحديث الكتالوج…",
   "statusSaved": "تم الحفظ.",
   "closeButton": "إغلاق الإعدادات",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "الإبلاغ عن مشكلة",
+  "feedbackIntro": "هل وجدت خطأ؟ افتح مشكلة على GitHub مع تعبئة إصدارك ونظامك مسبقًا — أو راسلنا عبر البريد الإلكتروني بدلًا من ذلك."
 }

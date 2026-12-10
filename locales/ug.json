@@ -57,5 +57,7 @@
   "statusRefreshing": "كاتالوگ يېڭىلىنىۋاتىدۇ…",
   "statusSaved": "ساقلاندى.",
   "closeButton": "تەڭشەكلەرنى تاقاڭ",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "بىر مەسىلىنى دوكلات قىلىڭ",
+  "feedbackIntro": "خاتالىق بايقىدىڭىزمۇ؟ GitHub تە نەشرىڭىز ۋە سىستېمىڭىز تولدۇرۇلغان ھالدا مەسىلە ئېچىڭ — ياكى بىزگە ئېلخەت ئەۋەتسىڭىزمۇ بولىدۇ."
 }

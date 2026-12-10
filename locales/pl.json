@@ -57,5 +57,7 @@
   "statusRefreshing": "Odświeżanie katalogu…",
   "statusSaved": "Zapisano.",
   "closeButton": "Zamknij ustawienia",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Zgłoś problem",
+  "feedbackIntro": "Znalazłeś błąd? Otwórz zgłoszenie na GitHubie z już wypełnioną wersją i systemem — albo napisz do nas e-mailem"
 }

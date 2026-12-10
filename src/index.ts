@@ -31,6 +31,26 @@ import {
   renderProgressHtml,
 } from "./settingsPanel";
 import type { PanelModel, PanelSettings } from "./settingsPanel";
+import { buildIssueUrl, buildMailtoUrl } from "./feedback";
+import { version as PLUGIN_VERSION } from "../package.json";
+
+/** Host platform label for the feedback diagnostics (Joplin runs with Node integration). */
+function platformLabel(): string {
+  try {
+    const platform = typeof process !== "undefined" ? process.platform : "";
+    if (platform === "win32") return "Windows";
+    if (platform === "darwin") return "macOS";
+    if (platform === "linux") return "Linux";
+    if (platform) return platform;
+    const ua = typeof navigator !== "undefined" ? navigator.userAgent || "" : "";
+    if (/Windows/i.test(ua)) return "Windows";
+    if (/Mac OS X|Macintosh/i.test(ua)) return "macOS";
+    if (/Linux/i.test(ua)) return "Linux";
+  } catch {
+    /* ignore */
+  }
+  return "unknown";
+}
 
 /**
  * Joplin plugins run in the Electron renderer with Node integration, so a plain `fetch` is not
@@ -403,6 +423,16 @@ async function ensurePanel(): Promise<string> {
 async function render(model: PanelModel, status = ""): Promise<void> {
   if (!panelHandle) return;
   panelModel = model;
+  // FEEDBACK SPEC 1.0.0: the destinations carry only the plugin version and the
+  // platform, never a key or an endpoint.
+  const info = { version: PLUGIN_VERSION, platform: platformLabel() };
+  const feedbackT = translatorFor(panelLocale);
+  model.feedback = {
+    issueUrl: buildIssueUrl(info),
+    mailtoUrl: buildMailtoUrl(info),
+    intro: feedbackT("feedbackIntro"),
+    issueLabel: feedbackT("btnFeedback"),
+  };
   await joplin.views.panels.setHtml(panelHandle, renderPanelHtml(model, status));
 }
 
@@ -496,6 +526,13 @@ async function handlePanelMessage(message: unknown): Promise<boolean> {
         ? t("statusRefreshFailed")
         : t("statusRefreshed", { COUNT: Object.keys(state.catalog.providers).length });
     await render(rebuilt, status);
+    return true;
+  }
+
+  if (received.action === "openFeedback") {
+    // The webview cannot reach the shell; the plugin opens the pre-filled
+    // destination in the user's browser (F4: only after an explicit click).
+    if (received.url) await joplin.commands.execute("openItem", received.url);
     return true;
   }
 

@@ -57,5 +57,7 @@
   "statusRefreshing": "Оновлення каталогу…",
   "statusSaved": "Збережено.",
   "closeButton": "Закрити налаштування",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Повідомити про проблему",
+  "feedbackIntro": "Знайшли помилку? Відкрийте issue на GitHub із уже заповненими версією та системою — або напишіть нам на email"
 }

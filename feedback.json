@@ -1,0 +1,12 @@
+{
+  "spec": "1.0.0",
+  "host": "dualtran-joplin",
+  "displayName": "Joplin",
+  "repo": "seigwen/dualtran-joplin",
+  "email": "seigwen@gmail.com",
+  "i18nKeys": [
+    "btnFeedback",
+    "feedbackIntro"
+  ],
+  "platformLimits": []
+}

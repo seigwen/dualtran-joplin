@@ -57,5 +57,7 @@
   "statusRefreshing": "Osvežavanje kataloga…",
   "statusSaved": "Sačuvano.",
   "closeButton": "Zatvori podešavanja",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Пријавите проблем",
+  "feedbackIntro": "Pronašli ste grešku? Otvorite GitHub issue sa već popunjenom verzijom i sistemom — ili nam pišite imejlom"
 }

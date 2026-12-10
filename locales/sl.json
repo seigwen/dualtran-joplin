@@ -57,5 +57,7 @@
   "statusRefreshing": "Osveževanje kataloga …",
   "statusSaved": "Shranjeno.",
   "closeButton": "Zapri nastavitve",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Prijavite težavo",
+  "feedbackIntro": "Našli ste hrošča? Odprite težavo na GitHubu z že izpolnjeno različico in sistemom – ali pa nam raje pišite po e-pošti."
 }
