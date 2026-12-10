@@ -57,5 +57,7 @@
   "settingsReasoningLabel": "推理強度（進階覆寫）",
   "settingsReasoningDescription": "設定面板的進階覆寫項：lowest、none、minimal、low、medium、high。",
   "closeButton": "關閉設定",
-  "progressTranslating": "正在翻譯…"
+  "progressTranslating": "正在翻譯…",
+  "btnFeedback": "回報問題",
+  "feedbackIntro": "發現問題？開啟已自動填入版本與系統資訊的 GitHub issue，或直接寄信給我們。"
 }

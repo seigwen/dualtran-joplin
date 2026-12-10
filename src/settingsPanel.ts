@@ -24,6 +24,7 @@ import {
 } from "./catalog";
 import type { Catalog, ModelOption, ProviderOption } from "./catalog";
 import type { Translator } from "./i18n";
+import { FEEDBACK_EMAIL } from "./feedback";
 
 export interface PanelSettings {
   engine: string;
@@ -51,6 +52,8 @@ export interface PanelModel {
   catalog: Catalog;
   t: Translator;
   languageNames: Record<string, string>;
+  /** Pre-built feedback destinations (FEEDBACK SPEC 1.0.0); set by index.ts. */
+  feedback?: { issueUrl: string; mailtoUrl: string; intro: string; issueLabel: string };
 }
 
 export interface PanelDraft {
@@ -255,16 +258,20 @@ export function applyReasoningChange(model: PanelModel, setting: string): PanelM
  * message is not one we understand.
  */
 export interface PanelMessage {
-  action: "save" | "refresh" | "close";
+  action: "save" | "refresh" | "close" | "openFeedback";
   draft?: PanelDraft;
+  /** Destination posted by the feedback buttons (openFeedback only). */
+  url?: string;
 }
 
 export function readPanelMessage(raw: unknown): PanelMessage | null {
   if (!raw || typeof raw !== "object") return null;
   const message = raw as Partial<PanelMessage>;
-  if (message.action !== "save" && message.action !== "refresh" && message.action !== "close") return null;
+  const actions = ["save", "refresh", "close", "openFeedback"];
+  if (!message.action || !actions.includes(message.action)) return null;
   const draft = message.draft && typeof message.draft === "object" ? message.draft : undefined;
-  return { action: message.action, draft };
+  if (message.action === "openFeedback" && typeof message.url !== "string") return null;
+  return { action: message.action, draft, url: typeof message.url === "string" ? message.url : undefined };
 }
 
 /**
@@ -455,6 +462,17 @@ export function renderPanelHtml(model: PanelModel, status = ""): string {
     <button id="refresh" type="button">${escapeHtml(t("refreshButton"))}</button>
   </div>
   <div id="status" role="status">${escapeHtml(status)}</div>
+  ${
+    model.feedback
+      ? `<div class="feedback">
+    <p class="hint">${escapeHtml(model.feedback.intro)}</p>
+    <div class="actions">
+      <button id="feedbackIssue" type="button" data-url="${escapeHtml(model.feedback.issueUrl)}">${escapeHtml(model.feedback.issueLabel)}</button>
+      <button id="feedbackEmail" type="button" data-url="${escapeHtml(model.feedback.mailtoUrl)}">${escapeHtml(FEEDBACK_EMAIL)}</button>
+    </div>
+  </div>`
+      : ""
+  }
 </form>
 </body>
 </html>`;

@@ -57,5 +57,7 @@
   "statusRefreshing": "कैटलॉग रिफ़्रेश हो रहा है…",
   "statusSaved": "सहेज लिया गया।",
   "closeButton": "सेटिंग्स बंद करें",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "समस्या के बारे में बताएं",
+  "feedbackIntro": "बग मिला? अपना संस्करण और सिस्टम पहले से भरकर GitHub पर issue खोलें — या हमें ईमेल करें।"
 }

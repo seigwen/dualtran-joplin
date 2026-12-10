@@ -57,5 +57,7 @@
   "statusRefreshing": "מרענן את הקטלוג…",
   "statusSaved": "נשמר.",
   "closeButton": "סגירת ההגדרות",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "לדווח על בעיה",
+  "feedbackIntro": "מצאתם באג? פתחו issue ב-GitHub כשהגרסה והמערכת שלכם כבר ממולאות — או שלחו לנו אימייל במקום"
 }

@@ -57,5 +57,7 @@
   "statusRefreshing": "A katalógus frissítése…",
   "statusSaved": "Mentve.",
   "closeButton": "Beállítások bezárása",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Probléma bejelentése",
+  "feedbackIntro": "Hibát talált? Nyisson GitHub-issue-t az verzió és rendszer már kitöltve — vagy írjon nekünk e-mailt helyette."
 }

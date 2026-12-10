@@ -57,5 +57,7 @@
   "statusRefreshing": "Uppfæri skrána…",
   "statusSaved": "Vistað.",
   "closeButton": "Loka stillingum",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Tilkynna vandamál",
+  "feedbackIntro": "Fannstu villu? Opnaðu GitHub-issue með útgáfunni þinni og kerfinu þegar fyllt út — eða sendu okkur tölvupóst í staðinn."
 }

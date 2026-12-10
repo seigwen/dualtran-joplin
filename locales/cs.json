@@ -57,5 +57,7 @@
   "statusRefreshing": "Katalog se obnovuje…",
   "statusSaved": "Uloženo.",
   "closeButton": "Zavřít nastavení",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Nahlásit problém",
+  "feedbackIntro": "Našli jste chybu? Otevřete issue na GitHubu s již vyplněnou verzí a systémem — nebo nám napište e-mailem."
 }

@@ -57,5 +57,7 @@
   "statusRefreshing": "Die katalogus word verfris…",
   "statusSaved": "Gestoor.",
   "closeButton": "Sluit instellings",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Rapporteer 'n probleem",
+  "feedbackIntro": "Fout gevind? Open 'n GitHub-kwessie met jou weergawe en stelsel reeds ingevul — of stuur eerder vir ons 'n e-pos"
 }

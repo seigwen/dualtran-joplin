@@ -57,5 +57,7 @@
   "statusRefreshing": "Catalogus wordt vernieuwd…",
   "statusSaved": "Opgeslagen.",
   "closeButton": "Instellingen sluiten",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Meld een probleem",
+  "feedbackIntro": "Een bug gevonden? Open een GitHub-issue met je versie en systeem al ingevuld — of stuur ons een e-mail"
 }

@@ -57,5 +57,7 @@
   "statusRefreshing": "Γίνεται ανανέωση του καταλόγου…",
   "statusSaved": "Αποθηκεύτηκε.",
   "closeButton": "Κλείσιμο ρυθμίσεων",
-  "progressTranslating": "Translating…"
+  "progressTranslating": "Translating…",
+  "btnFeedback": "Αναφορά προβλήματος",
+  "feedbackIntro": "Βρήκατε κάποιο σφάλμα; Ανοίξτε ένα ζήτημα στο GitHub με την έκδοση και το σύστημά σας ήδη συμπληρωμένα — ή στείλτε μας email."
 }
